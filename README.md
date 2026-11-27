@@ -1,5 +1,5 @@
 # beware, things on here are probably outdated
-ive stopped putting stuff on github because im lazy and dont feel like it
+ive migrated away from github because i dont feel like using github anymore and im self hosting stuff
 
 ## anyways...
 
